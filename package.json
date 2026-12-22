@@ -1,0 +1,22 @@
+{
+  "name": "playwright-ecoroute",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Playwright E2E suite for EcoRoute (https://ecorouteai.com)",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed --workers=1",
+    "test:ui": "playwright test --ui",
+    "test:high": "playwright test --grep @high",
+    "discover": "node utils/discover.mjs",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "dotenv": "^18.0.10",
+    "typescript": "^7.1.2"
+  }
+}
